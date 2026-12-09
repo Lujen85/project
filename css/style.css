@@ -1,0 +1,478 @@
+/* ==============================
+   1. 首頁封面 Hero
+   ============================== */
+
+.hero {
+    aspect-ratio: 16 / 9;
+    /* 設定封面長寬比例為 16:9 */
+
+    background-image: url("../images/sushishop.jpg");
+    /* 設定封面背景圖片 */
+
+    background-size: cover;
+    /* 讓背景圖片填滿整個區域 */
+
+    background-position: center;
+    /* 背景圖片置中 */
+
+    background-repeat: no-repeat;
+    /* 背景圖片不重複 */
+
+    display: flex;
+    /* 使用 Flex 排版 */
+
+    justify-content: center;
+    /* 水平方向置中 */
+
+    align-items: center;
+    /* 垂直方向置中 */
+
+    text-align: center;
+    /* 文字置中 */
+
+    color: white;
+    /* 文字顏色設定為白色 */
+}
+
+/* 設定封面主標題 */
+.hero h1 {
+    font-size: 50px;
+    /* 標題字體大小 */
+
+    font-weight: bold;
+    /* 設定粗體 */
+}
+
+/* 設定封面段落文字 */
+.hero p {
+    font-size: 20px;
+    /* 段落字體大小 */
+}
+
+/* 滑鼠移到封面按鈕時的樣式 */
+.hero .btn:hover {
+    background-color: orange;
+    /* 背景變成橘色 */
+
+    color: white;
+    /* 文字變成白色 */
+}
+
+/* ==============================
+   2. 菜單商品圖片
+   ============================== */
+
+/* 設定 Bootstrap 卡片圖片 */
+.card-img-top {
+    height: 220px;
+    /* 圖片高度固定為 220px */
+
+    object-fit: cover;
+    /* 圖片填滿範圍，超出的部分裁切 */
+}
+
+/* ==============================
+   3. RWD 響應式設計
+   ============================== */
+
+/* 當螢幕寬度小於或等於 768px 時 */
+@media (max-width: 768px) {
+
+    .hero {
+        aspect-ratio: 4 / 3;
+        /* 手機版封面比例改為 4:3 */
+
+        background-position: center;
+        /* 背景圖片維持置中 */
+    }
+}
+
+/* ==============================
+   4. 網頁捲動效果
+   ============================== */
+
+/* 設定整個網頁的捲動行為 */
+html {
+    scroll-behavior: smooth;
+    /* 點擊導覽連結時平滑捲動 */
+}
+
+/* ==============================
+   5. 菜單卡片美化
+   ============================== */
+
+.card {
+    background-color: #FFFCF6;
+    /* 卡片背景使用暖白色 */
+
+    border: 1px solid #E2D3BE;
+    /* 設定淺木色邊框 */
+
+    border-radius: 12px;
+    /* 設定卡片圓角 */
+
+    overflow: hidden;
+    /* 隱藏超出卡片範圍的內容 */
+
+    box-shadow: 0 4px 12px rgba(73, 51, 38, 0.08);
+    /* 設定卡片陰影 */
+
+    transition: transform 0.3s, box-shadow 0.3s;
+    /* 設定動畫時間 */
+}
+
+/* 滑鼠移到卡片上時 */
+.card:hover {
+    transform: translateY(-5px);
+    /* 卡片向上移動 5px */
+
+    box-shadow: 0 8px 18px rgba(73, 51, 38, 0.16);
+    /* 加深卡片陰影 */
+}
+
+/* ==============================
+   6. 輪播圖片
+   ============================== */
+
+/* 設定輪播區域中的圖片 */
+#sushiCarousel img {
+    width: 100%;
+    /* 圖片寬度填滿容器 */
+
+    height: 400px;
+    /* 圖片高度設定為 400px */
+
+    object-fit: contain;
+    /* 完整顯示圖片，不裁切 */
+
+    object-position: center;
+    /* 圖片置中 */
+}
+
+/* 設定人氣壽司推薦的輪播項目 */
+#sushiCarousel .carousel-item {
+    height: 400px;
+    /* 設定每張輪播圖片區域的高度為 400px */
+
+    background-color: #E8D8C2;
+    /* 設定背景顏色為淺木色 */
+
+    border-radius: 12px;
+    /* 設定四個角落的圓角為 12px */
+
+    overflow: hidden;
+    /* 隱藏超出輪播區域的內容 */
+}
+
+/* 設定輪播項目裡面的圖片 */
+#sushiCarousel .carousel-item img {
+    width: 100%;
+    /* 圖片寬度填滿輪播項目 */
+
+    height: 100%;
+    /* 圖片高度填滿輪播項目 */
+
+    object-fit: contain;
+    /* 完整顯示圖片，不裁切 */
+
+    object-position: center;
+    /* 圖片置中 */
+}
+
+/* ==============================
+   7. 輪播左右切換按鈕
+   ============================== */
+
+/* 同時設定上一張和下一張按鈕的圖示 */
+#sushiCarousel .carousel-control-prev-icon,
+#sushiCarousel .carousel-control-next-icon {
+    background-color: rgba(0, 0, 0, 0.6);
+    /* 設定半透明黑色背景 */
+
+    border-radius: 50%;
+    /* 將背景變成圓形 */
+
+    padding: 20px;
+    /* 增加圖示周圍的空間 */
+
+    background-size: 60%;
+    /* 設定箭頭圖示大小 */
+
+    transform: translateY(60px);
+    /* 將箭頭圖示往下移動 60px */
+}
+
+/* 設定左右切換按鈕的範圍 */
+#sushiCarousel .carousel-control-prev,
+#sushiCarousel .carousel-control-next {
+    top: 0;
+    /* 距離上方 0 */
+
+    bottom: 0;
+    /* 距離下方 0 */
+
+    height: 100%;
+    /* 高度填滿輪播區域 */
+
+    align-items: center;
+    /* 垂直方向置中 */
+
+    transform: none;
+    /* 不套用額外位移 */
+}
+
+/* ==============================
+   8. 線上訂位區塊
+   ============================== */
+
+/* 設定整個訂位區域 */
+#reservation {
+    background-color: #E8D8C2;
+    /* 設定淺木色背景 */
+
+    scroll-margin-top: 40px;
+    /* 捲動定位時，上方預留 40px */
+}
+
+/* 設定訂位表單 */
+#reservation form {
+    max-width: 600px;
+    /* 表單最大寬度為 600px */
+
+    margin: 0 auto;
+    /* 左右外距自動，讓表單置中 */
+}
+
+/* 設定訂位表單外觀 */
+#reservation fieldset {
+    background-color: #FFFCF6;
+    /* 表單背景使用暖白色 */
+
+    border: 1px solid #D8C8B3;
+    /* 加上淺木色邊框 */
+
+    border-radius: 12px;
+    /* 讓表單四個角變圓 */
+
+    padding: 25px;
+    /* 增加表單內部留白 */
+}
+
+/* 設定訂位表單標題 */
+#reservation legend {
+    color: #493326;
+    /* 使用深咖啡色 */
+
+    font-weight: bold;
+    /* 讓標題文字加粗 */
+
+    padding: 0 10px;
+    /* 增加標題左右留白 */
+}
+
+/* 同時設定訂位區域中的輸入框和下拉選單 */
+#reservation input,
+#reservation select {
+    width: 230px;
+    /* 設定寬度為 230px */
+
+    padding: 10px;
+    /* 設定內距 */
+
+    border: 1px solid #D8C8B3;
+    /* 設定淺木色邊框 */
+
+    border-radius: 8px;
+    /* 讓輸入欄位的四個角變圓 */
+}
+
+/* 點擊輸入欄位時的效果 */
+#reservation input:focus,
+#reservation select:focus {
+    border-color: #8B6047;
+    /* 點擊時改成咖啡色邊框 */
+
+    box-shadow: 0 0 0 3px rgba(139, 96, 71, 0.15);
+    /* 加上淡淡的外框陰影 */
+}
+
+/* 設定訂位送出按鈕 */
+#reservation button {
+    background-color: #493326;
+    /* 設定深咖啡色背景 */
+
+    color: #F8F1E6;
+    /* 設定米白色文字 */
+
+    border: none;
+    /* 移除原本的邊框 */
+
+    border-radius: 8px;
+    /* 設定圓角 */
+
+    padding: 10px 25px;
+    /* 設定按鈕內部留白 */
+
+    cursor: pointer;
+    /* 滑鼠移入時顯示手指游標 */
+
+    transition: 0.3s;
+    /* 讓滑鼠移入效果平滑 */
+}
+
+/* 滑鼠移入訂位按鈕時 */
+#reservation button:hover {
+    background-color: #8B6047;
+    /* 背景改成較淺的咖啡色 */
+}
+
+/* ==============================
+   9. 區塊導覽定位
+   ============================== */
+
+/* 設定所有 section 的捲動定位間距 */
+section {
+    scroll-margin-top: 40px;
+    /* 捲動定位時，上方預留 40px */
+}
+
+/* 單獨設定菜單區塊 */
+#menu {
+    scroll-margin-top: 80px;
+    /* 菜單捲動定位時，上方預留 80px */
+}
+
+/* ==============================
+   10. 訂位成功訊息
+   ============================== */
+
+/* 設定訂位成功後顯示的文字 */
+#reservationMessage {
+    text-align: center;
+    /* 文字水平置中 */
+
+    color: black;
+    /* 文字設定為黑色 */
+
+    margin-top: 20px;
+    /* 與上方表單保持 20px 距離 */
+}
+
+/* 訂位確認視窗 */
+.reservation-modal {
+    background-color: #f8f4ec;
+
+    border: 1px solid #d8c8b3;
+
+    border-radius: 12px;
+}
+
+/* 標題區域 */
+.reservation-modal .modal-header {
+    background-color: #5b4030;
+
+    color: white;
+
+    border-bottom: none;
+}
+
+.reservation-modal .modal-title {
+    font-weight: bold;
+}
+
+.reservation-modal .modal-header small {
+    color: #e2d2bd;
+
+    font-size: 11px;
+}
+
+/* 內容區域 */
+.reservation-modal .modal-body {
+    color: #4b382b;
+}
+
+.reservation-modal .modal-body h4 {
+    font-weight: bold;
+}
+
+.reservation-modal .modal-body p {
+    margin-bottom: 10px;
+}
+
+/* 訂位資料區 */
+.reservation-info {
+    background-color: #fffdf8;
+
+    padding: 20px;
+
+    border-radius: 8px;
+}
+
+.reservation-info h6 {
+    font-weight: bold;
+
+    color: #5b4030;
+}
+
+/* 確定按鈕 */
+.reservation-btn {
+    background-color: #5b4030;
+
+    color: white;
+
+    padding: 8px 30px;
+}
+
+.reservation-btn:hover {
+    background-color: #765640;
+
+    color: white;
+}
+
+/* ==============================
+   11. 導覽列配色
+   ============================== */
+
+.custom-navbar {
+    background-color: #E8D8C2 !important;
+    /* 設定淺木色背景 */
+
+    border-bottom: 1px solid #D8C8B3;
+    /* 加上淺木色底線 */
+}
+
+/* ==============================
+   12. 全網站背景與文字配色
+   ============================== */
+
+body {
+    background-color: #F3EBDD;
+    /* 全網站使用米白色背景 */
+
+    color: #493326;
+    /* 全網站文字使用深咖啡色 */
+}
+
+/* 主要內容區塊 */
+#menu,
+#about,
+#contact {
+    background-color: #F3EBDD;
+    /* 設定米白色背景 */
+}
+
+/* ==============================
+   13. 頁尾美化
+   ============================== */
+
+/* 設定網站頁尾 */
+footer {
+    background-color: #493326;
+    /* 深咖啡色背景 */
+
+    color: #F8F1E6;
+    /* 米白色文字 */
+
+    border-top: 3px solid #B9956B;
+    /* 頁尾上方加上木質金色分隔線 */
+}
